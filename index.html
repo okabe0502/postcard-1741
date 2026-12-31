@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#F6F3EC">
+<title>1741 · 上海邮政博物馆</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap">
+<style>
+  :root{
+    --paper:#F6F3EC;
+    --ink:#2B2926;
+    --ink-2:#5C564D;
+    --hair:#D9D3C7;
+    --gold:#9B7248;
+    --green:#33473B;
+  }
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-weight:400;
+    line-height:1.75;
+  }
+  .page{
+    max-width:560px;
+    margin:0 auto;
+    padding:44px 26px 56px;
+  }
+  /* ---------- 抬头 ---------- */
+  .eyebrow{
+    font-size:11px;
+    letter-spacing:.14em;
+    color:var(--ink-2);
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:34px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px;height:1px;background:var(--gold);
+    display:block;
+  }
+  .num{
+    font-family:"Noto Serif SC",Georgia,serif;
+    font-weight:600;
+    font-size:clamp(78px,23vw,116px);
+    line-height:.86;
+    letter-spacing:.02em;
+    color:var(--ink);
+    margin:0 0 12px -4px;
+    font-feature-settings:"tnum";
+  }
+  h1{
+    font-family:"Noto Serif SC",Georgia,serif;
+    font-weight:600;
+    font-size:clamp(21px,5.6vw,26px);
+    line-height:1.45;
+    letter-spacing:.02em;
+    margin:0 0 14px;
+  }
+  .meta{
+    font-size:12.5px;
+    color:var(--ink-2);
+    letter-spacing:.02em;
+    padding-bottom:22px;
+    border-bottom:1px solid var(--hair);
+    margin-bottom:26px;
+  }
+  .meta span{white-space:nowrap;}
+  .meta .sep{color:var(--hair);padding:0 8px;}
+  /* ---------- 图 ---------- */
+  figure{
+    margin:0 0 30px;
+  }
+  .frame{
+    background:#FFFDF8;
+    padding:7px;
+    border:1px dashed #CFC7B7;
+  }
+  .frame img{
+    display:block;
+    width:100%;
+    height:auto;
+    filter:contrast(1.02) saturate(.97);
+  }
+  figcaption{
+    font-size:11px;
+    color:#8A8274;
+    letter-spacing:.02em;
+    margin-top:9px;
+    text-align:right;
+  }
+  /* ---------- 正文 ---------- */
+  p{
+    font-size:15px;
+    line-height:1.95;
+    margin:0 0 18px;
+    text-align:justify;
+    letter-spacing:.01em;
+  }
+  p:first-of-type::first-letter{
+    font-family:"Noto Serif SC",Georgia,serif;
+    font-weight:600;
+    font-size:34px;
+    line-height:1;
+    float:left;
+    margin:6px 8px 0 0;
+    color:var(--gold);
+  }
+  .note{
+    font-size:11.5px;
+    line-height:1.8;
+    color:#8A8274;
+    margin:2px 0 30px;
+    letter-spacing:.01em;
+  }
+  /* ---------- 下一站 ---------- */
+  .next{
+    border-top:1px solid var(--hair);
+    padding-top:20px;
+    margin-top:34px;
+    display:flex;
+    gap:16px;
+    align-items:flex-start;
+  }
+  .next .badge{
+    font-family:"Noto Serif SC",Georgia,serif;
+    font-size:11px;
+    letter-spacing:.1em;
+    color:#FFFDF8;
+    background:var(--green);
+    padding:4px 8px;
+    flex:0 0 auto;
+    margin-top:2px;
+  }
+  .next-txt{font-size:13.5px;line-height:1.8;}
+  .next-txt b{
+    font-family:"Noto Serif SC",Georgia,serif;
+    font-weight:600;
+    font-size:15px;
+  }
+  .next-txt small{
+    display:block;
+    font-size:11.5px;
+    color:var(--ink-2);
+    margin-top:2px;
+  }
+  /* ---------- 页脚 ---------- */
+  footer{
+    margin-top:44px;
+    padding-top:16px;
+    border-top:1px solid var(--hair);
+    font-size:10.5px;
+    line-height:1.9;
+    color:#948C7E;
+    letter-spacing:.02em;
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+  }
+  footer .right{text-align:right;white-space:nowrap;}
+</style>
+</head>
+<body>
+<main class="page">
+
+  <div class="eyebrow">上海邮政博物馆　二楼　解放与人民邮政展区</div>
+
+  <div class="num">1741</div>
+  <h1>一只信箱，八年不失手</h1>
+  <div class="meta">
+    <span>1938—1949</span><span class="sep">/</span><span>地下层信箱间 → 展厅</span><span class="sep">/</span><span>07 · 12</span>
+  </div>
+
+  <figure>
+    <div class="frame">
+      <img src="mailbox.jpg" alt="1741 号信箱格口，与相邻信箱同排陈列">
+    </div>
+    <figcaption>1741 与相邻信箱同排，嵌在一片铁皮格口里。</figcaption>
+  </figure>
+
+  <p>它本来是地下层数千只出租信箱中的一只。大楼天潼路一侧的地下层是信箱间，商行和个人按月租用，图的是信不丢。</p>
+
+  <p>太平洋战争爆发后，所有邮件都要过日军邮检。中共上海邮局总支把它租了下来——手续、缴费、地址担保一样不缺，动手的是藏在邮局里的党员和进步职工：错峰取件，夜间转运。</p>
+
+  <p>苏区的指令、毛泽东讲话的印版、《苏联文艺》和《时代》周刊、《新华日报》特刊、汇款凭证，都从这里过。八年多，没有失手，没有中断，没有被查封。</p>
+
+  <p>它现在就在二楼展厅里。你碰这张卡的时候，手里这个东西，当年干的是同一件事。</p>
+
+  <div class="note">馆内展出为同型信箱，编号非原件。</div>
+
+  <div class="next">
+    <span class="badge">下一站</span>
+    <div class="next-txt">
+      <b>民信局</b>　两块展板
+      <small>回到「起源与发展」展区，从官办驿传走到民间通信那一侧。</small>
+    </div>
+  </div>
+
+  <footer>
+    <div>面向观展引导的交互明信片</div>
+    <div class="right">扫不出？用卡背二维码</div>
+  </footer>
+
+</main>
+</body>
+</html>
